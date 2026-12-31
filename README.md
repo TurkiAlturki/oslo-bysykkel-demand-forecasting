@@ -11,24 +11,12 @@ Predicting how many Oslo City Bike trips start in each hour (city-wide), using c
 
 See `oslo_bysykkel/docs/frozen_decisions.md` for the order in which experiments were run and decisions were fixed.
 
-## Code and instructions
+## Documentation
 
-Code, instructions and results are in [`oslo_bysykkel/`](oslo_bysykkel/):
+Project documentation, configuration and requirements are in [`oslo_bysykkel/`](oslo_bysykkel/), including [`oslo_bysykkel/README.md`](oslo_bysykkel/README.md) and [`oslo_bysykkel/SOURCE_ATTRIBUTION.md`](oslo_bysykkel/SOURCE_ATTRIBUTION.md).
 
-- English: [`oslo_bysykkel/README.md`](oslo_bysykkel/README.md)
-- العربية: [`oslo_bysykkel/START_HERE_AR.md`](oslo_bysykkel/START_HERE_AR.md)
+> Note: this public copy currently contains the project documentation, configuration and requirements. The full source code, outputs and bundled dataset from the original private team repository still need to be pushed here from a local clone.
 
 ## Data
 
 Historical trip data (April–September 2023–2026) comes from Oslo Bysykkel open data: https://oslobysykkel.no/en/open-data/historical (Norwegian Licence for Open Government Data, NLOD 2.0). The bundled dataset zip from the original private repository is not included in this public copy; download the monthly CSV files from the source above and place them as described in `oslo_bysykkel/README.md`.
-
-## Quick start
-
-```bash
-cd oslo_bysykkel
-python -m venv .venv
-.venv/Scripts/python -m pip install -r requirements.txt  # Mac/Linux: .venv/bin/python
-.venv/Scripts/python extract_dataset.py
-.venv/Scripts/python prepare_data.py
-.venv/Scripts/python run_experiments.py --phase validation
-```
